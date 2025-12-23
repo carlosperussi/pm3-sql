@@ -1,0 +1,21 @@
+ID,Nome,Descrição,Preço,Categoria
+1,Smartphone A, Combina estilo e desempenho em um dispositivo elegante.,2999,Smartphone
+2,Smartphone B, É a escolha perfeita para quem busca um design moderno.,8500,Smartphone
+3,Smartphone C,"Design premium e recursos inovadores, o Smartphone C redefine a tecnologia móvel.",11000,Smartphone
+4,Smartphone D,Oferece desempenho excepcional e recursos inovadores em um design elegante e moderno.,4500,Smartphone
+5,Tablet A,Oferece portabilidade excepcional e entretenimento envolvente.,3999,Tablet
+6,Tablet B,"Leve e poderoso, o Tablet B é ideal para produtividade em qualquer lugar.",2780,Tablet
+7,Tablet C,"O Tablet C é sua janela para o mundo digital, combinando um design elegante com funcionalidades avançadas.",7800,Tablet
+8,Tablet D,O Tablet D combina portabilidade e potência.,6400,Tablet
+9,Smartwatch A,"Une moda e tecnologia, oferecendo recursos inteligentes e monitoramento de saúde em um dispositivo elegante.",2500,Smartwatch
+10,Smartwatch B,Com estilo moderno e funcionalidades inteligentes mantém você conectado e ativo.,1800,Smartwatch
+11,Smartwatch C,"Elegante e inteligente, o Smartwatch C é o parceiro perfeito para um estilo de vida ativo.",3499,Smartwatch
+12,Smartwatch D,"É o auge da sofisticação tecnológica, oferecendo funcionalidades avançadas e estilo premium para o pulso.",2780,Smartwatch
+13,Notebook A,"É a combinação ideal de desempenho e mobilidade, proporcionando uma experiência eficiente em qualquer lugar.",7900,Notebook
+14,Notebook B,"Leve e potente, o Notebook B é projetado para a produtividade em trânsito",15000,Notebook
+15,Notebook C,Com um design elegante e desempenho robusto é a escolha ideal para profissionais que buscam estilo e eficiência.,5780,Notebook
+16,Notebook D,É a escolha definitiva para quem busca desempenho superior e mobilidade.,9765,Notebook
+17,Fone A,Oferecem qualidade sonora excepcional e conforto duradouro.,780,Fone
+18,Fone B,"Compactos e potentes, os Fones B proporcionam uma experiência sonora premium.",1499,Fone
+19,Fone C,"Combinam estilo e áudio de alta qualidade, oferecendo conforto excepcional para longas sessões de audição.",357,Fone
+20,Fone D,"Entregam áudio envolvente e conforto supremo, proporcionando uma experiência sonora imersiva em qualquer lugar.",599,Fone
